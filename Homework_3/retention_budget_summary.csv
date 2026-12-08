@@ -1,0 +1,2 @@
+Active_Customers,Expected_Annual_Churns,Risk_Threshold,At_Risk_Customers,Expected_Targeted_Churns,Total_At_Risk_CLV,Risk_Weighted_CLV_Proxy,Annual_Budget,Expected_Customers_Retained,Benefit_Proxy,Net_Benefit_Proxy
+726,71.01481018689287,0.15,157,35.5553335304613,139832.17967417842,30187.14577595541,3925,8.888833382615324,7546.786443988853,3621.7864439888526
